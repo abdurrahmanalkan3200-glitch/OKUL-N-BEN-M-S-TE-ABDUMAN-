@@ -1,2 +1,2 @@
-# OKUL-N-BEN-M-S-TE-ABDUMAN-
+BİYOLOJİ KONU ANLATIMI 
 Vido konu anlatımı 
